@@ -1,6 +1,6 @@
 {
-  "version": "1.8.2",
-  "installerUrl": "https://github.com/yheiakadylan/photoshop_premium_updates/releases/download/v1.8.2/Cai_dat_PTS_Creative_Studio_Rust.exe",
-  "sha256": "c8345c14ae9ff0c0695628176b9f7a0979225dbf976bb1494596e32716d2636e",
-  "notes": "Automatic update 1.8.2"
+  "version": "1.8.3",
+  "installerUrl": "https://github.com/yheiakadylan/photoshop_premium_updates/releases/download/v1.8.3/Cai_dat_PTS_Creative_Studio_Rust.exe",
+  "sha256": "2bd63d527d254d5b22c90428130f90e45dd177747a8226b46752b0d4d6b49a7b",
+  "notes": "Automatic update 1.8.3"
 }
